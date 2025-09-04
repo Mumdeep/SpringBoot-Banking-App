@@ -1,0 +1,90 @@
+
+	Core Java
+
+1. oops conncept :
+		* Four prinnciples of oops.
+		* diff between methodoverloading & methodoverriding
+		* diff between abstract class & interface
+		* diff between this & super
+		* define constructor
+2. deadlock situation : 
+		* what is deadlock
+		* how deadlock occurs
+		* how to avoid deadlock
+		* how to detect deadlock
+		
+3. type of constructor : default constructor, parameterized constructor, copy constructor
+4. Marker interface
+5. method overloading and method overriding
+6. static block
+7. synchronised means
+8. synchronised block and method
+9. thread and process difference
+10. use of final
+11. type of variables
+12. wrapper classes
+13. why wrapper class
+14. diff between arraylist and linkedlist
+15. concurrent hashset
+16. interface me constructor q nhi hota hai?
+17. diff between abstract and interface
+18.garbage collector
+19.inter thread communication
+20. hashset and linkedhashset difference
+21.hashmap and treemap difference
+22.wait, notify , notifyall
+
+
+	GIT
+1. git fetch
+2. git pull
+
+
+	JDBC
+
+1. type of statement
+2.collable statement
+3. prepare statement
+4. jdbc internal working
+
+	SERVLET
+
+1. How many object in servlet and type of object in servlet.
+2. servlet method
+3. servlet filter
+4. web.xml and servlet.xml me difference
+5. filterchain
+
+	SpringBoot
+
+1. spring mvc
+2. spring architecture
+3. spring ORM
+4. spring jdbc
+5. boot jdbc
+6. hibernate
+7. JPA
+8. common between JPA and hibernate
+9. spring security workflow
+10.  jerk working 
+11. use of jerks.builder()
+12. use of concat()
+13. annotations : springbootapplication , restcontroller, controller
+14. microservices
+15.how two api communicate with each other
+16.annotations : component, service, repository
+17. Why you use JPA over hibernate? Is there any similarity
+18. Diff between Hibernate and JPA
+19. Pagination
+20. Diff between spring and springboot
+21. Docker working
+
+	SQL
+1. indexing
+2. Type of indexing
+3. Outerjoin type
+
+	DSA
+1. aabbcdde print 1st unique element only
+2. [4,1,2,5] reuse kro
+3. tree and graph working
