@@ -15,6 +15,13 @@ import lombok.Setter;
 @Entity
 public class Account {
 
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long id;
+
+    @Column(name = "account_holder_name")
+    private String accountHolderName;
+    private double balance;
     public void setId(Long id) {
         this.id = id;
     }
@@ -33,9 +40,7 @@ public class Account {
         this.balance = balance;
     }
 
-    @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private Long id;
+
 
     public Account() {
     }
@@ -52,7 +57,5 @@ public class Account {
         return balance;
     }
 
-    @Column(name = "account_holder_name")
-    private String accountHolderName;
-    private double balance;
+
 }

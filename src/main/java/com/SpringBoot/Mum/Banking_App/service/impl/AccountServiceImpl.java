@@ -13,13 +13,11 @@ import java.util.stream.Collectors;
 @Service
 public class AccountServiceImpl implements AccountService {
 
-
+    private AccountRepository accountRepository;
     public AccountServiceImpl(AccountRepository accountRepository) {
+
         this.accountRepository = accountRepository;
     }
-
-    private AccountRepository accountRepository;
-
 
     @Override
     public AccountDto createAccount(AccountDto accountDto) {

@@ -13,12 +13,14 @@ import java.util.Map;
 @RequestMapping("/api/accounts")
 public class AccountController {
 
-    public AccountController(AccountService accountService) {
-        this.accountService = accountService;
-    }
 
     private AccountService accountService;
 
+    //Constructor
+    public AccountController(AccountService accountService) {
+
+        this.accountService = accountService;
+    }
     // Add Account Rest API
     @PostMapping
     public ResponseEntity<AccountDto> addAccount(@RequestBody AccountDto accountDto){
